@@ -1,0 +1,1 @@
+import{j as r,M as t}from"./index-De7NxWIw.js";function i({close:e}){return r.jsx(t,{title:"Reference library",close:e,children:r.jsx("p",{children:"The private reference library is unavailable in the public test."})})}function n(e){return null}export{i as C,n as S};

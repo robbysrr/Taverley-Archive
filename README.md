@@ -8,7 +8,7 @@ not connect to the private Archive service.
 GitHub Pages serves the static site from `docs/`.
 
 The [R31 browser test](https://robbysrr.github.io/Taverley-Archive/archive-test/)
-runs the Archive client from checkpoint `49bb6f9` with synthetic fixtures and
+runs the Archive client from checkpoint `98cd7d2` with synthetic fixtures and
 isolated browser-local saves. There is no account or cloud sync. The public
 build excludes private reference catalogs, bundled artwork, saved records,
 and server-backed Guild and market features. Use Backups & history to export

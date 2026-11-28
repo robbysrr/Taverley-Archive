@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Run a fictional encounter and keep session notes in the Taverley’s Archive public demo.">
+  <title>Taverley’s Archive · Public demo</title>
+  <link rel="stylesheet" href="./archive.css">
+  <script src="./archive.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./"><span class="sigil" aria-hidden="true">✧</span> Taverley’s Archive</a>
+      <nav aria-label="Workspace"><a href="#encounter">Encounter</a><a href="#notes">Notes</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">Public demo</p>
+      <h1>Harbor Watch</h1>
+      <p>A practice campaign for running turns, tracking hit points, and keeping notes. Changes save in this browser.</p>
+    </section>
+    <div class="workspace">
+      <section id="encounter" class="panel encounter" aria-labelledby="encounter-title">
+        <header><p class="eyebrow">Encounter</p><h2 id="encounter-title">Trouble at the tidegate</h2></header>
+        <div class="turn" aria-live="polite"><div><span id="round" class="muted"></span><strong id="active"></strong></div><button id="advance" type="button" class="primary">Next turn <span aria-hidden="true">→</span></button></div>
+        <h3>Initiative order</h3>
+        <div id="roster" class="roster" role="group" aria-label="Select a combatant"></div>
+        <form id="adjust" class="adjust">
+          <div>
+            <h3>Target &amp; hit points</h3>
+            <p class="muted" id="target"></p>
+          </div>
+          <div class="adjust-controls">
+            <label>Amount<input id="amount" name="amount" type="number" inputmode="numeric" min="1" max="999" required value="1"></label>
+            <button type="submit" name="mode" value="damage">Damage</button>
+            <button type="submit" name="mode" value="heal">Heal</button>
+          </div>
+        </form>
+        <div class="history">
+          <h3>Encounter log</h3>
+          <ol id="events" aria-label="Recent encounter activity"></ol>
+          <p id="no-events" class="muted">Turn and hit point changes will appear here.</p>
+        </div>
+      </section>
+      <section id="notes" class="panel notes" aria-labelledby="notes-title">
+        <header><p class="eyebrow">Session journal</p><h2 id="notes-title">Table notes</h2></header>
+        <form id="journal">
+          <label for="entry">New note</label>
+          <textarea id="entry" maxlength="1000" rows="4" placeholder="What happened at the table?"></textarea>
+          <button type="submit">Save note</button>
+        </form>
+        <ul id="entries" class="entries"></ul>
+        <p id="no-entries" class="muted">Saved notes will appear here.</p>
+      </section>
+    </div>
+    <footer><span>Fictional practice data</span><button id="reset" type="button" class="quiet">Reset demo</button></footer>
+    <p id="status" class="visually-hidden" role="status"></p>
+    <p id="storage-warning" class="storage-warning" role="status" hidden>Browser storage is unavailable. Keep this tab open to retain your changes.</p>
+  </main>
+</body>
+</html>

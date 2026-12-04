@@ -1,0 +1,1 @@
+import{j as n}from"./index-BATYcVXq.js";function s({scene:r}){return n.jsx("img",{className:`desk-banner desk-banner--${r}`,src:`/art/workspace/desk/${r}.webp`,alt:"",width:508,height:508,loading:"lazy",decoding:"async",onError:e=>{e.currentTarget.hidden=!0}})}export{s as D};
